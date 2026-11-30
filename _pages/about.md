@@ -43,10 +43,10 @@ You can find my CV [here](assets/pdf/CV__Ons_Rameh.pdf).
 
 ## Papers
 ---
-# Preprints
+### Preprints
 
 
-# Published papers
+### Published papers
 
 **Cutoff phenomenon for asymmetric zero range process with monotone rates.**  
 _Annals of Probability_, .
