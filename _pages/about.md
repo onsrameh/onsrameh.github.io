@@ -30,9 +30,9 @@ My interests lie at the interface between Probability Theory, Analysis, and Stat
 
 You can find my CV [here](assets/pdf/CV__Ons_Rameh.pdf).
 
-**Contact:** orameh [at] dma.ens.fr  
+**Contact:** ons.rameh [at] sorbonne-universite.fr  
 
-**Offices:** 15-16 (305), [Laboratoire Jacques-Louis Lions], Sorbonne Université, 4 place Jussieu, 75005 Paris.
+**Office:** 15-16 (305), [Laboratoire Jacques-Louis Lions](https://www.ljll.fr), Sorbonne Université, 4 place Jussieu, 75005 Paris.
 
 
 
@@ -119,7 +119,13 @@ You can find my CV [here](assets/pdf/CV__Ons_Rameh.pdf).
 ## Teaching and Supervision
 ---
 
-### 2024–2026
+### 2025–2026
+
+- **Random Growth Models, Phase Separation and Hamilton-Jacobi PDE** (Summer graduate school, [SLMath](https://www.slmath.org/workshops/1128#overview_workshop), Berkeley).  Teaching Assistant.
+- **Mathematical Statistics** (Master course, ENS-PSL). Teaching Assistant.  
+- **Mathematics for Economists** (Bachelor course, ENS-PSL).
+
+### 2024–2025
 - **Mathematical Statistics** (Master course, ENS-PSL). Teaching Assistant.  
 - **Mathematics for Economists** (Bachelor course, ENS-PSL).  
 
