@@ -23,7 +23,10 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
-I am a PhD student in Probability Theory under the supervision of [Max Fathi](https://www.normalesup.org/~mfathi/).  
+I am currently a postdoctoral researcher at the [Laboratoire Jacques-Louis Lions](https://www.ljll.fr), Sorbonne Université, working with [Scott Armstrong](https://www.scottnarmstrong.com/).
+  
+I completed my PhD in July 2026, at École Normale Supérieure of Paris and at Université Paris-Cité, under the supervision of [Max Fathi](https://www.normalesup.org/~mfathi/).  You can find the thesis manuscript here.
+
 My interests lie at the interface between Probability Theory, Analysis, and Statistical Physics.
 
 **Research Interests:** Interacting Particle Processes, Mixing Times, Hydrodynamic Limits, and Fluctuations.
@@ -32,7 +35,7 @@ You can find my CV [here](assets/pdf/CV__Ons_Rameh.pdf).
 
 **Contact:** ons.rameh [at] sorbonne-universite.fr  
 
-**Office:** 15-16 (305), [Laboratoire Jacques-Louis Lions](https://www.ljll.fr), Sorbonne Université, 4 place Jussieu, 75005 Paris.
+**Office:** 15-16 (305), [LJLL](https://www.ljll.fr), Sorbonne Université, 4 place Jussieu, 75005 Paris.
 
 
 
