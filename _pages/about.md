@@ -32,9 +32,9 @@ You can find my CV [here](assets/pdf/CV__Ons_Rameh.pdf).
 
 **Contact:** orameh [at] dma.ens.fr  
 
-**Offices:**
-- Espace Verdier (V03), École Normale Supérieure, 45 rue d’Ulm, 75005 Paris  
-- Université Paris-Cité, 8 place Aurélie Nemours, 75013 Paris  
+**Offices:** 15-16 (305), [Laboratoire Jacques-Louis Lions], Sorbonne Université, 4 place Jussieu, 75005 Paris.
+
+
 
 ---
 
