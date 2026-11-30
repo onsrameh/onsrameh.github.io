@@ -43,13 +43,16 @@ You can find my CV [here](assets/pdf/CV__Ons_Rameh.pdf).
 
 ## Papers
 ---
+
 ### Preprints
 
+**Cutoff Phenomenon for the Glauber-Misanthrope process in a perturbative regime**
+[ArXiv link](https://arxiv.org/abs/2610.21898), (2026).
 
 ### Published papers
 
 **Cutoff phenomenon for asymmetric zero range process with monotone rates.**  
-_Annals of Probability_, .
+_Annals of Probability_ (2026), [PDF](assets/pdf/AOP1814.pdf)|[DOI](https://projecteuclid.org/journals/annals-of-probability/volume-54/issue-6/Cutoff-phenomenon-for-asymmetric-zero-range-process-with-monotone-rates/10.1214/25-AOP1814.short).
 
 
 <br>
