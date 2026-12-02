@@ -136,15 +136,21 @@ _Annals of Probability_ (2026), [PDF](assets/pdf/AOP1814.pdf) | [DOI](https://do
  
 - **Random Growth Models, Phase Separation and Hamilton–Jacobi PDE** (Summer graduate school, [SLMath](https://www.slmath.org/workshops/1128#overview_workshop), Berkeley, June 2026). Teaching Assistant.
 - **Mathematical Statistics** (Master course, ENS-PSL). Teaching Assistant.  
-- **Mathematics for Economists** (Bachelor course, ENS-PSL).
+- **Mathematics for Economists** (Bachelor course, ENS-PSL). Lecturer.
+
 ### 2024–2025
+
 - **Mathematical Statistics** (Master course, ENS-PSL). Teaching Assistant.  
-- **Mathematics for Economists** (Bachelor course, ENS-PSL).  
+- **Mathematics for Economists** (Bachelor course, ENS-PSL). Lecturer.
+  
 ### 2023–2024
+
 - **Supervision of two Bachelor theses**, ENS-PSL.  
 - **Mathematical Statistics** (Master course, ENS-PSL). Teaching Assistant.  
-- **Mathematics for Economists** (Bachelor course, ENS-PSL).  
+- **Mathematics for Economists** (Bachelor course, ENS-PSL). Lecturer.
+  
 ### 2022–2023
+
 - **Oral examinations** (first- and second-year math and physics students in CPGE, Lycée Chaptal).  
 ---
  
