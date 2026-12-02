@@ -27,10 +27,8 @@ I am currently a CNRS postdoctoral researcher at the [Laboratoire Jacques-Louis 
  
 I completed my PhD in July 2026 at École Normale Supérieure – PSL and Université Paris Cité, under the supervision of [Max Fathi](https://www.normalesup.org/~mfathi/), with a thesis entitled *Cutoff and Emergent Macroscopic Behaviour in Interacting Particle Systems*. You can find the thesis manuscript [here](assets/pdf/these_rameh_ons_vf_apres_soutenance.pdf).
  
-My interests lie at the interface between Probability Theory, Analysis, and Statistical Physics.
- 
-**Research Interests:** Interacting Particle Processes, Mixing Times, Hydrodynamic Limits, and Fluctuations.
- 
+**Research Interests:** My research lies at the interface between probability, analysis and statistical physics. I study interacting particle systems: their convergence to equilibrium (mixing times, cutoff) and their macroscopic behaviour (hydrodynamic limits, fluctuations). More recently, I have also been working on stochastic homogenization.
+
 You can find my CV [here](assets/pdf/CV__Ons_Rameh.pdf).
  
 **Contact:** ons.rameh [at] sorbonne-universite.fr  
