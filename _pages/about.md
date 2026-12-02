@@ -25,7 +25,7 @@ latest_posts:
 ---
 I am currently a CNRS postdoctoral researcher at the [Laboratoire Jacques-Louis Lions](https://www.ljll.fr), Sorbonne Université, working with [Scott Armstrong](https://www.scottnarmstrong.com/).
  
-I completed my PhD in July 2026 at École Normale Supérieure – PSL and Université Paris Cité, under the supervision of [Max Fathi](https://www.normalesup.org/~mfathi/), with a thesis entitled *Cutoff and Emergent Macroscopic Behaviour in Interacting Particle Systems*. You can find the thesis manuscript [here](TODO-thesis-link).
+I completed my PhD in July 2026 at École Normale Supérieure – PSL and Université Paris Cité, under the supervision of [Max Fathi](https://www.normalesup.org/~mfathi/), with a thesis entitled *Cutoff and Emergent Macroscopic Behaviour in Interacting Particle Systems*. You can find the thesis manuscript [here](assets/pdf/these_rameh_ons_vf_apres_soutenance.pdf).
  
 My interests lie at the interface between Probability Theory, Analysis, and Statistical Physics.
  
