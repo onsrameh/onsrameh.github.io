@@ -23,6 +23,12 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
+
+<style>
+  .clearfix h2 { font-size: 1.8rem; margin-top: 1.5rem; }
+  .clearfix h3 { font-size: 1.15rem; font-weight: 600; margin-top: 1rem; }
+</style>
+
 I am currently a CNRS postdoctoral researcher at the [Laboratoire Jacques-Louis Lions](https://www.ljll.fr), Sorbonne Université, working with [Scott Armstrong](https://www.scottnarmstrong.com/).
  
 I completed my PhD in July 2026 at École Normale Supérieure – PSL and Université Paris Cité, under the supervision of [Max Fathi](https://www.normalesup.org/~mfathi/). You can find the thesis manuscript [here](assets/pdf/these_rameh_ons_vf_apres_soutenance.pdf).
@@ -43,7 +49,9 @@ You can find my CV [here](assets/pdf/CV_Ons_Rameh.pdf).
 <br>
 
 ## Papers
- 
+
+---
+
 ### Preprints
  
 **Cutoff phenomenon for the Glauber–Misanthrope process in a perturbative regime.**  
@@ -58,7 +66,9 @@ _Annals of Probability_ (2026), [PDF](assets/pdf/AOP1814.pdf) | [DOI](https://do
 <br>
  
 ## Research Talks
- 
+
+---
+
 ### Upcoming
  
 - [Probability Seminar](https://indico.math.cnrs.fr/event/17911/)  
@@ -136,6 +146,8 @@ _Annals of Probability_ (2026), [PDF](assets/pdf/AOP1814.pdf) | [DOI](https://do
  
 ## Teaching and Supervision
  
+---
+
 ### 2025–2026
  
 - **Random Growth Models, Phase Separation and Hamilton–Jacobi PDE** (Summer graduate school, [SLMath](https://www.slmath.org/workshops/1128#overview_workshop), Berkeley, June 2026). Teaching Assistant.
