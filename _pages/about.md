@@ -69,12 +69,14 @@ _Annals of Probability_ (2026), [PDF](assets/pdf/AOP1814.pdf) | [DOI](https://do
   January 2027, Université de Rennes, France  
 - [Probability Seminar](https://www.i2m.univ-amu.fr/evenements/cutoff-phenomenon-for-the-decoupling-random-walks-on-the-complete-graph/)  
   December 2026, I2M, Aix-Marseille Université, France  
+
 ### 2026
  
 - Conference: Combinatorics and Discrete Probability  
   November 2026, CIRM, Marseille, France  
 - [Journées de Toulouse du projet ANR Conviviality](https://indico.math.cnrs.fr/event/15751/overview)  
   May 2026, Toulouse, France  
+
 ### 2025
  
 - [Mathematical Physics & Analysis Seminar](https://talks-calendar.ista.ac.at/events/6084)  
@@ -121,10 +123,12 @@ _Annals of Probability_ (2026), [PDF](assets/pdf/AOP1814.pdf) | [DOI](https://do
   January 2024, DMA, ENS-PSL, France  
 - [Probability and Statistics Seminar (PhD session)](https://www.lpsm.paris/seminaires/seminairemod/index)  
   January 2024, LPSM, Université Paris Cité, France  
+
 ### 2023
  
 - [PhD Students Seminar](https://irma.math.unistra.fr/seminaires/seminaire-doctorants-2023.html)  
   April 2023, IRMA, Université de Strasbourg, France  
+
 </details>
  
  
@@ -152,5 +156,5 @@ _Annals of Probability_ (2026), [PDF](assets/pdf/AOP1814.pdf) | [DOI](https://do
 ### 2022–2023
 
 - **Oral examinations** (first- and second-year math and physics students in CPGE, Lycée Chaptal).  
+
 ---
- 
