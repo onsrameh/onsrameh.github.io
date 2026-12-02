@@ -45,7 +45,6 @@ You can find my CV [here](assets/pdf/CV__Ons_Rameh.pdf).
 <br>
 
 ## Papers
----
  
 ### Preprints
  
@@ -61,7 +60,6 @@ _Annals of Probability_ (2026), [PDF](assets/pdf/AOP1814.pdf) | [DOI](https://do
 <br>
  
 ## Research Talks
----
  
 ### Upcoming
  
@@ -135,7 +133,6 @@ _Annals of Probability_ (2026), [PDF](assets/pdf/AOP1814.pdf) | [DOI](https://do
 <br>
  
 ## Teaching and Supervision
----
  
 ### 2025–2026
  
