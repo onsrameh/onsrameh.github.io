@@ -29,7 +29,7 @@ I completed my PhD in July 2026 at École Normale Supérieure – PSL and Univer
  
 **Research Interests:** My research lies at the interface between probability, analysis and statistical physics. I study interacting particle systems: their convergence to equilibrium (mixing times, cutoff) and their macroscopic behaviour (hydrodynamic limits, fluctuations). More recently, I have also been working on stochastic homogenization.
 
-You can find my CV [here](assets/pdf/CV__Ons_Rameh.pdf).
+You can find my CV [here](assets/pdf/CV_Ons_Rameh.pdf).
  
 **Contact:** ons.rameh [at] sorbonne-universite.fr  
  
