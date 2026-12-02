@@ -95,9 +95,11 @@ _Annals of Probability_ (2026), [PDF](assets/pdf/AOP1814.pdf) | [DOI](https://do
 - LAGA Probability Seminar  
   January 2025, LAGA, Université Sorbonne Paris Nord, France  
 - [ICJ – UMPA joint Probability Seminar](https://indico.math.cnrs.fr/event/13297/)  
-  January 2025, Université de Lyon, France  
+  January 2025, Université de Lyon, France
+  
 <details markdown="block">
 <summary><b>Show older talks</b></summary>
+ 
 ### 2024
  
 - Markov Workshop  
